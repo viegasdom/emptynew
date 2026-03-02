@@ -1,6 +1,6 @@
 resource "lab" "main" {
-  title       = "Connect Test"
-  description = "Outline the lab's learning objectives, topics, and prerequisites."
+  title       = "Connect Test - Updated"
+  description = "Testing connect flow"
 
   layout = resource.layout.single_panel
 
